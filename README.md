@@ -105,3 +105,7 @@ pnpm evals       # checks the prompts with the real model, 1 to 2 minutes
 ## Data
 
 Before using this commercially, check the terms of each service: [Deezer](https://developers.deezer.com/termsofuse), [MusicBrainz](https://musicbrainz.org/doc/MusicBrainz_API) and [Wikipedia](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use). Wikipedia text is under CC BY-SA.
+
+## License
+
+The code is under the [MIT license](LICENSE). It does not cover the data from the music services, which have their own terms (see above).
